@@ -1,0 +1,21 @@
+variable "aws_region" {
+  description = "AWS region"
+  type        = string
+  default     = "eu-central-1"
+}
+
+variable "project_name" {
+  description = "Resurs adlarinin prefiksi"
+  type        = string
+  default     = "lab5-ADINIZ"
+}
+
+variable "vpc_cidr" {
+  type    = string
+  default = "10.0.0.0/16"
+}
+
+variable "subnet_cidr" {
+  type    = string
+  default = "10.0.1.0/24"
+}
